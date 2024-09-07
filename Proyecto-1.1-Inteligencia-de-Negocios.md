@@ -16,8 +16,4 @@ Pendiente
 ### Sección 6. (8%) Trabajo en equipo
 La solución se encuentra en el documento
 
-
-
-* Link del Notebook en Google Colab (el código está igualmente la sección de "<> Code" del repositorio): https://colab.research.google.com/drive/1KG0w05DApza7jEx6mru1EiyaVDQzC4YE?usp=sharing
-* Link del Video de explicación del proyecto y sus resultados: PENDIENTE
  
