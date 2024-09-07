@@ -11,9 +11,9 @@ La solución está en el Notebook
 ### Sección 3. (20%) Modelado y evaluación
 La solución está en el Notebook
 ### Sección 4. (20%) Resultados
-Pendiente
+La solución se encuentra en el documento
 ### Sección 5. (10%) Mapa de actores relacionado con el producto de datos creado
-Pendiente
+La solución se encuentra en el documento
 ### Sección 6. (8%) Trabajo en equipo
 La solución se encuentra en el documento
 
