@@ -1,8 +1,8 @@
 Acontinuacion se enunciará la ubicación de los distintos entregables de la primera Etapa del Proyecto, estos son:
 ### Sección 1. (10%) Entendimiento del negocio y enfoque analítico
-Se encuentra en el documento que tiene la siguiente ruta.
+La solución se encuentra en el documento
 ### Sección 2. (20%) Entendimiento y preparación de los datos
-La solución está en el Notebook que está en la sección de "<>Code" de este repositorio al igual que en el link de Google Colab adjunto.
+La solución está en el Notebook
 ### Sección 3. (20%) Modelado y evaluación
 La solución está en el Notebook
 ### Sección 4. (20%) Resultados
