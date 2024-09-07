@@ -1,4 +1,4 @@
-Acontinuacion se enunciará la ubicación de los distintos entregables de la primera Etapa del Proyecto, estos son:
+A continuación se enunciará la ubicación de los distintos entregables de la primera Etapa del Proyecto, estos son:
 ### Sección 1. (10%) Entendimiento del negocio y enfoque analítico
 La solución se encuentra en el documento
 ### Sección 2. (20%) Entendimiento y preparación de los datos
